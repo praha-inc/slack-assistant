@@ -186,8 +186,8 @@ importers:
   .:
     dependencies:
       '@langchain/anthropic':
-        specifier: 1.6.9
-        version: 1.6.9(@langchain/core@1.5.6(@opentelemetry/api@1.10.0)(ws@8.23.1))
+        specifier: 1.6.10
+        version: 1.6.10(@langchain/core@1.5.6(@opentelemetry/api@1.10.0)(ws@8.23.1))
       '@langchain/core':
         specifier: 1.5.6
         version: 1.5.6(@opentelemetry/api@1.10.0)(ws@8.23.1)
@@ -715,11 +715,11 @@ packages:
   '@keyv/serialize@1.1.1':
     resolution: {integrity: sha512-dXn3FZhPv0US+7dtJsIi2R+c7qWYiReoEh5zUntWCf4oSpMNib8FDhSoed6m3QyZdx5hK7iLFkYk3rNxwt8vTA==}
 
-  '@langchain/anthropic@1.6.9':
-    resolution: {integrity: sha512-Sxz3Al8oRUmyJcWnZPPMxQIzRb2H7A5fQfTcuignu6ojTrBbA7TcwYqgWPU07x09JlM8U18q5z0xkSoAPcttuA==}
+  '@langchain/anthropic@1.6.10':
+    resolution: {integrity: sha512-+ey0ge7lJbBdK9oImdYB7ANUalAciTkIeEseQg9ynF0UnmiW8SWzgXTcDu0qxY3+K0KFsyn4pe4MVUrBvZ3EIw==}
     engines: {node: '>=20'}
     peerDependencies:
-      '@langchain/core': ^1.5.4
+      '@langchain/core': ^1.5.6
 
   '@langchain/core@1.5.6':
     resolution: {integrity: sha512-A2EIz2ac+0uyZAqyuYw2eDA5U7y4qUTD7KkC59M5jEzESIL2ChzXc57ooPEfu1vlBcSfqi6yB7MHDHaEUJLDsw==}
@@ -2341,7 +2341,7 @@ snapshots:
 
   '@keyv/serialize@1.1.1': {}
 
-  '@langchain/anthropic@1.6.9(@langchain/core@1.5.6(@opentelemetry/api@1.10.0)(ws@8.23.1))':
+  '@langchain/anthropic@1.6.10(@langchain/core@1.5.6(@opentelemetry/api@1.10.0)(ws@8.23.1))':
     dependencies:
       '@anthropic-ai/sdk': 1.20.0(zod@4.6.7)
       '@langchain/core': 1.5.6(@opentelemetry/api@1.10.0)(ws@8.23.1)
