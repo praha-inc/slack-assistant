@@ -192,11 +192,11 @@ importers:
         specifier: 1.5.7
         version: 1.5.7(@opentelemetry/api@1.10.0)(ws@8.23.1)
       '@langchain/langgraph':
-        specifier: 1.8.1
-        version: 1.8.1(@langchain/core@1.5.7(@opentelemetry/api@1.10.0)(ws@8.23.1))(zod@4.6.7)
+        specifier: 1.8.2
+        version: 1.8.2(@langchain/core@1.5.7(@opentelemetry/api@1.10.0)(ws@8.23.1))(zod@4.6.7)
       '@langchain/mcp-adapters':
         specifier: 2.0.3
-        version: 2.0.3(@langchain/core@1.5.7(@opentelemetry/api@1.10.0)(ws@8.23.1))(@langchain/langgraph@1.8.1(@langchain/core@1.5.7(@opentelemetry/api@1.10.0)(ws@8.23.1))(zod@4.6.7))
+        version: 2.0.3(@langchain/core@1.5.7(@opentelemetry/api@1.10.0)(ws@8.23.1))(@langchain/langgraph@1.8.2(@langchain/core@1.5.7(@opentelemetry/api@1.10.0)(ws@8.23.1))(zod@4.6.7))
       dedent:
         specifier: 1.7.2
         version: 1.7.2
@@ -743,8 +743,8 @@ packages:
       react-dom:
         optional: true
 
-  '@langchain/langgraph@1.8.1':
-    resolution: {integrity: sha512-3gnGpdxztEeVchbu3NWvRGcoZRtCRXQ0En/8XL2kR/H0Hmno+S9OYF2D/+rL2SkTN61ixGk4z+K/XEPlzjGG6A==}
+  '@langchain/langgraph@1.8.2':
+    resolution: {integrity: sha512-sKH+e/O+oFHhJvFfxuyiXEI7rHcaBOVuPbwQq7Y+EzoIl5llOV3btueCfYd3wItViZb7pEcPLNCUbx2IuQrtuw==}
     engines: {node: '>=18'}
     peerDependencies:
       '@langchain/core': ^1.3.4
@@ -2382,7 +2382,7 @@ snapshots:
       p-queue: 9.3.5
       p-retry: 7.1.1
 
-  '@langchain/langgraph@1.8.1(@langchain/core@1.5.7(@opentelemetry/api@1.10.0)(ws@8.23.1))(zod@4.6.7)':
+  '@langchain/langgraph@1.8.2(@langchain/core@1.5.7(@opentelemetry/api@1.10.0)(ws@8.23.1))(zod@4.6.7)':
     dependencies:
       '@langchain/core': 1.5.7(@opentelemetry/api@1.10.0)(ws@8.23.1)
       '@langchain/langgraph-checkpoint': 1.2.3(@langchain/core@1.5.7(@opentelemetry/api@1.10.0)(ws@8.23.1))
@@ -2394,10 +2394,10 @@ snapshots:
       - react
       - react-dom
 
-  '@langchain/mcp-adapters@2.0.3(@langchain/core@1.5.7(@opentelemetry/api@1.10.0)(ws@8.23.1))(@langchain/langgraph@1.8.1(@langchain/core@1.5.7(@opentelemetry/api@1.10.0)(ws@8.23.1))(zod@4.6.7))':
+  '@langchain/mcp-adapters@2.0.3(@langchain/core@1.5.7(@opentelemetry/api@1.10.0)(ws@8.23.1))(@langchain/langgraph@1.8.2(@langchain/core@1.5.7(@opentelemetry/api@1.10.0)(ws@8.23.1))(zod@4.6.7))':
     dependencies:
       '@langchain/core': 1.5.7(@opentelemetry/api@1.10.0)(ws@8.23.1)
-      '@langchain/langgraph': 1.8.1(@langchain/core@1.5.7(@opentelemetry/api@1.10.0)(ws@8.23.1))(zod@4.6.7)
+      '@langchain/langgraph': 1.8.2(@langchain/core@1.5.7(@opentelemetry/api@1.10.0)(ws@8.23.1))(zod@4.6.7)
       '@modelcontextprotocol/client': 2.5.0
       '@modelcontextprotocol/core': 2.5.0
       zod: 4.6.7
